@@ -1,0 +1,6 @@
+{
+  "name": "OSF HackOne 2K26",
+  "description": "India’s Biggest Online Student Hackathon landing page by Our Startup Freelancer, featuring key stats, interactive tracks, timeline, prize pools, and community registration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
